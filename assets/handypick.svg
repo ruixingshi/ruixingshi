@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" width="22" height="22">
-  <title>handypick</title>
+  <title>HandyPick</title>
   <rect width="22" height="22" rx="5" fill="#fff"/>
   <!-- The stacked cards from handypick's MenuBarIcon.drawMark, in AppKit coordinates. -->
   <g transform="translate(11 11) rotate(-12) scale(1 -1) translate(-11 -9)" fill="#111">

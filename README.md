@@ -1,5 +1,5 @@
 <p align="center">
   <a href="https://deernova.me/">
-    <img src="assets/mountain-deer.png" width="720" alt="A stag walking through a snowy clearing beneath mountain peaks." />
+    <img src="assets/star-bearing-stag.png" width="720" alt="A black stag carries a red star between its antlers as it walks along a ridge above mountains drawn in ASCII." />
   </a>
 </p>

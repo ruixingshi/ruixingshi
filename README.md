@@ -4,7 +4,7 @@
   </a>
 </p>
 
-I’m currently working on AI agents, developer tools, and interface design.
+<p>I focus on AI agents, developer tools, and interface design.<br>Here’s what I’m exploring and building.</p>
 
 <p>
   <a href="https://github.com/deernova-studio/deernova"><img src="https://raw.githubusercontent.com/deernova-studio/deernova/c02e5e9759a50d604474b00a4bfca6e39182a597/apps/website/assets/deernova-studio-icon.png" width="16" height="16" align="absmiddle" alt="">&ensp;Deernova</a> — Helps AI agents build consistent interfaces.<br>

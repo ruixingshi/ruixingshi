@@ -1,15 +1,5 @@
 <p align="center">
   <a href="https://deernova.me/">
-    <img src="assets/deernova-deer.gif" width="840" alt="A deer walking under the stars. Visit Deernova for the interactive animation." />
+    <img src="assets/deernova-daylight.gif" width="720" alt="A deer walks through grassland, rice fields, the coast, and snowy woods as color washes over the landscape. Visit the interactive Deernova homepage." />
   </a>
 </p>
-
-Hi, I'm rising.
-
-Interested in AI, software design, and developer tools.
-
-```text
- /\_/\
-( o.o )  Curious by default.
- > ^ <
-```
